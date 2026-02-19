@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booky – Login</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+  <div class="glass-panel">
+    <div class="glass-panel-inner">
+      <div class="glass-title">
+        <h1>LOGIN</h1>
+        <p>Welcome back. Sign in to continue to your library.</p>
+      </div>
+
+      <form id="loginForm" action="/login" method="POST" novalidate>
+        <div class="glass-form-group">
+          <label for="loginUserId">Username</label>
+          <input class="glass-input" type="text" id="loginUserId" name="userId" placeholder="Your user ID" required />
+        </div>
+
+        <div class="glass-form-group">
+          <label for="loginPassword">Password</label>
+          <input class="glass-input" type="password" id="loginPassword" name="password" placeholder="Your password"
+            required />
+        </div>
+
+        <p id="loginError" class="error-message"></p>
+
+        <button type="submit" class="glass-btn">Sign in</button>
+      </form>
+
+      <div class="glass-footer">
+        <span>Don't have an account yet? <a href="/register">Create one here</a></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+
+</html>
+
